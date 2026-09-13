@@ -2,10 +2,10 @@ import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { useInboxUnread } from '../context/InboxUnreadContext'
 import { AiChatProvider } from '../context/AiChatContext'
-import AcmBalloonLogo from '../components/AcmBalloonLogo'
-import AiChatLauncher from '../components/ai/AiChatLauncher'
-import CommunitySubHeader from '../components/community/CommunitySubHeader'
-import UserMenuDropdown from '../components/UserMenuDropdown'
+import AcmBalloonLogo from '../shared/ui/AcmBalloonLogo'
+import AiChatLauncher from '../features/wiki/components/AiChatLauncher'
+import CommunitySubHeader from '../shared/community/CommunitySubHeader'
+import UserMenuDropdown from '../shared/ui/UserMenuDropdown'
 
 const NAV_ITEMS = [
   { to: '/', label: '首页', end: true },

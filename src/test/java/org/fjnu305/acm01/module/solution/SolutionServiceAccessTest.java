@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.solution;
 
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.search.support.SearchDocumentFactory;
 import org.fjnu305.acm01.module.solution.dto.SolutionUpdateRequest;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;

@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.social.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.result.Result;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.social.service.FollowService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.DeleteMapping;

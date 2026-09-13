@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { fetchInboxUnreadCount } from '../api/inbox'
+import { fetchInboxUnreadCount } from '../features/inbox/api'
 import { useAuth } from './AuthContext'
 
 interface InboxUnreadContextValue {

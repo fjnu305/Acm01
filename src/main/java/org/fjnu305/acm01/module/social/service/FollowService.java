@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.social.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.social.entity.FollowEntity;
 import org.fjnu305.acm01.module.social.mapper.FollowMapper;
 import org.fjnu305.acm01.module.user.mapper.UserMapper;

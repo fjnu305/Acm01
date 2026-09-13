@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.search.service;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.access.ContentAccessPolicy;
-import org.fjnu305.acm01.Common.access.Viewer;
+import org.fjnu305.acm01.common.access.ContentAccessPolicy;
+import org.fjnu305.acm01.common.access.Viewer;
 import org.fjnu305.acm01.module.search.config.SearchProperties;
 import org.fjnu305.acm01.module.search.support.SearchHitSupport;
 import org.fjnu305.acm01.module.search.vo.SearchHitVO;

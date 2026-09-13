@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.inbox.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.fjnu305.acm01.module.inbox.dto.BroadcastMessageDTO;
 import org.fjnu305.acm01.module.inbox.dto.SendPersonalMessageDTO;
 import org.fjnu305.acm01.module.inbox.vo.ChatMessageVO;

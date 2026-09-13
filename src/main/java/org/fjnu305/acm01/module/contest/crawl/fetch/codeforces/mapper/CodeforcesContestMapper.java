@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.crawl.fetch.codeforces;
 
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.crawl.fetch.codeforces.dto.CodeforcesContestListResponse.CodeforcesContestItem;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;
 import org.springframework.stereotype.Component;

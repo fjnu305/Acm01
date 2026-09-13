@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.contest.crawl.schedule;
 
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.enums.CrawlTriggerType;
-import org.fjnu305.acm01.Common.job.RedisJobLock;
+import org.fjnu305.acm01.common.enums.CrawlTriggerType;
+import org.fjnu305.acm01.common.job.RedisJobLock;
 import org.fjnu305.acm01.module.contest.crawl.config.CrawlScheduleProperties;
 import org.fjnu305.acm01.module.contest.crawl.service.ContestCrawlService;
 import org.quartz.DisallowConcurrentExecution;

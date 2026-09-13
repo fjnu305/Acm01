@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.crawl.exception;
 
 import lombok.Getter;
-import org.fjnu305.acm01.Common.enums.CrawlErrorType;
+import org.fjnu305.acm01.common.enums.CrawlErrorType;
 
 /**
  * 爬虫拉取失败统一异常。

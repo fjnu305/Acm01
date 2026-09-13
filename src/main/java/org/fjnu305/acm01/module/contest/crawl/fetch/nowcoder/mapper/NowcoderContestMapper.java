@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.crawl.fetch.nowcoder;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.crawl.fetch.nowcoder.dto.NowcoderContestItem;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;
 import org.springframework.stereotype.Component;

@@ -1,9 +1,9 @@
 package org.fjnu305.acm01.module.subscription;
 
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.contest.query.mapper.ContestQueryMapper;
-import org.fjnu305.acm01.module.notify.writeTask.api.NotifyTaskScheduler;
+import org.fjnu305.acm01.module.notify.writetask.api.NotifyTaskScheduler;
 import org.fjnu305.acm01.module.subscription.config.SubscriptionProperties;
 import org.fjnu305.acm01.module.subscription.entity.ContestSubscriptionEntity;
 import org.fjnu305.acm01.module.subscription.mapper.ContestSubscriptionMapper;

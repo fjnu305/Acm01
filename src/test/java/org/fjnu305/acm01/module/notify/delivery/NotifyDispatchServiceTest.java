@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.module.notify.delivery;
 
-import org.fjnu305.acm01.Common.enums.NotifyTaskStatus;
+import org.fjnu305.acm01.common.enums.NotifyTaskStatus;
 import org.fjnu305.acm01.module.notify.config.NotifyProperties;
 import org.fjnu305.acm01.module.notify.delivery.emailhandler.EmailNotifyHandler;
 import org.fjnu305.acm01.module.notify.delivery.service.NotifyDispatchService;

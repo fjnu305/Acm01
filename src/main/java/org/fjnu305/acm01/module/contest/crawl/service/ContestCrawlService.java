@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.contest.crawl.service;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.enums.ContestSource;
-import org.fjnu305.acm01.Common.enums.CrawlTriggerType;
+import org.fjnu305.acm01.common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.CrawlTriggerType;
 import org.fjnu305.acm01.module.contest.crawl.fetch.PlatformContestFetchService;
 import org.fjnu305.acm01.module.contest.crawl.fetch.PlatformFetchRegistry;
 import org.fjnu305.acm01.module.contest.crawl.mapper.ContestSourceMapper;

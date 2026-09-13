@@ -2,13 +2,13 @@ package org.fjnu305.acm01.module.contest.crawl.pipeline;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.enums.ContestSource;
-import org.fjnu305.acm01.Common.enums.CrawlTriggerType;
+import org.fjnu305.acm01.common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.CrawlTriggerType;
 import org.fjnu305.acm01.module.contest.crawl.fetch.ContestFetchSupport;
 import org.fjnu305.acm01.module.contest.crawl.fetch.PlatformContestFetchService;
 import org.fjnu305.acm01.module.contest.crawl.exception.CrawlFetchException;
 import org.fjnu305.acm01.module.contest.crawl.common.http.CrawlHttpClient;
-import org.fjnu305.acm01.Common.http.AppHttpProperties;
+import org.fjnu305.acm01.common.http.AppHttpProperties;
 import org.fjnu305.acm01.module.contest.crawl.service.ContestPersistService;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;
 import org.fjnu305.acm01.module.contest.log.dto.ContestPersistCountsDTO;

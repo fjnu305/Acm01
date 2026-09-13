@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.log.query;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.fjnu305.acm01.module.contest.log.entity.ContestCrawlLogEntity;
 import org.fjnu305.acm01.module.contest.log.mapper.ContestCrawlLogMapper;
 import org.fjnu305.acm01.module.contest.log.vo.CrawlLogVO;

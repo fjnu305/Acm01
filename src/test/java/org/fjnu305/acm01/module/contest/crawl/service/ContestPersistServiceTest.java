@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.module.contest.crawl.service;
 
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.crawl.mapper.ContestPersistMapper;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;
 import org.fjnu305.acm01.module.contest.entity.ContestEntity;

@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.solution.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
-import org.fjnu305.acm01.Common.util.PageParams;
+import org.fjnu305.acm01.common.result.PageResult;
+import org.fjnu305.acm01.common.util.PageParams;
 import org.fjnu305.acm01.module.solution.entity.SolutionEntity;
 import org.fjnu305.acm01.module.solution.mapper.SolutionFavoriteMapper;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;

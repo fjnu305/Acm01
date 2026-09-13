@@ -1,6 +1,4 @@
-import { ApiError, type Result } from './auth'
-
-export { ApiError }
+import { apiData } from './client'
 
 export interface SearchHit {
   type: string
@@ -36,16 +34,7 @@ export async function searchContent(params: {
   query.set('pageNum', String(params.pageNum ?? 1))
   query.set('pageSize', String(params.pageSize ?? 20))
 
-  const response = await fetch(`/api/search?${query.toString()}`)
-  const contentType = response.headers.get('content-type') ?? ''
-  if (!contentType.includes('application/json')) {
-    throw new ApiError(response.status, `非 JSON 响应 (${response.status})`)
-  }
-  const result = (await response.json()) as Result<SearchResult>
-  if (result.code !== 200) {
-    throw new ApiError(result.code, result.message)
-  }
-  return result.data
+  return apiData<SearchResult>(`/api/search?${query.toString()}`)
 }
 
 export function searchTypeLabel(type: string): string {
@@ -58,3 +47,5 @@ export function searchTypeLabel(type: string): string {
       return type
   }
 }
+
+export { ApiError } from './client'

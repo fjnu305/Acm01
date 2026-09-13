@@ -2,9 +2,9 @@ package org.fjnu305.acm01.module.contest.log.dto;
 
 import lombok.Builder;
 import lombok.Getter;
-import org.fjnu305.acm01.Common.enums.ContestSource;
-import org.fjnu305.acm01.Common.enums.CrawlErrorType;
-import org.fjnu305.acm01.Common.enums.CrawlTriggerType;
+import org.fjnu305.acm01.common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.CrawlErrorType;
+import org.fjnu305.acm01.common.enums.CrawlTriggerType;
 import org.fjnu305.acm01.module.contest.crawl.exception.CrawlFetchException;
 
 @Getter

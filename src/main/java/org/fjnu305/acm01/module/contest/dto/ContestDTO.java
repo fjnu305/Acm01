@@ -2,7 +2,7 @@ package org.fjnu305.acm01.module.contest.dto;
 
 import lombok.Builder;
 import lombok.Data;
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 
 import java.time.LocalDateTime;
 

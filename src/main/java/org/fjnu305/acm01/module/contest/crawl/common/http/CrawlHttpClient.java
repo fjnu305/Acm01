@@ -1,10 +1,10 @@
 package org.fjnu305.acm01.module.contest.crawl.common.http;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.enums.ContestSource;
-import org.fjnu305.acm01.Common.http.AppHttpClient;
-import org.fjnu305.acm01.Common.http.HttpClientException;
-import org.fjnu305.acm01.Common.http.HttpRequestOptions;
+import org.fjnu305.acm01.common.enums.ContestSource;
+import org.fjnu305.acm01.common.http.AppHttpClient;
+import org.fjnu305.acm01.common.http.HttpClientException;
+import org.fjnu305.acm01.common.http.HttpRequestOptions;
 import org.fjnu305.acm01.module.contest.crawl.common.rate.CrawlRateLimiter;
 import org.fjnu305.acm01.module.contest.crawl.exception.CrawlFetchException;
 import org.springframework.stereotype.Component;

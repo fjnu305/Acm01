@@ -1,6 +1,6 @@
 # 模块 4：消息通知 — 实施文档
 
-> 到点了给用户发邮件；内部分 **writeTask → discovery → delivery** 三块  
+> 到点了给用户发邮件；内部分 **writetask → discovery → delivery** 三块  
 > 文档版本：v2.1 | 状态：**MVP + A3 增强已完成**
 
 ---
@@ -11,7 +11,7 @@
 
 | 子块 | 时机 | 干什么 |
 |------|------|--------|
-| **writeTask** | 订阅 / 取消时（模块 3 触发） | 往 `notify_task` **写**未来任务 |
+| **writetask** | 订阅 / 取消时（模块 3 触发） | 往 `notify_task` **写**未来任务 |
 | **discovery** | 每分钟 Quartz | **找**到期任务，按用户分组，交给执行侧 |
 | **delivery** | MQ 消费或本地直调 | **发**邮件，更新状态，写 `notify_log` |
 
@@ -21,7 +21,7 @@
 
 ```text
                     ┌──────────────────────────────────────┐
-                    │  writeTask（写任务）                   │
+                    │  writetask（写任务）                   │
                     │  触发：模块 3 订阅/取消                 │
                     ├──────────────────────────────────────┤
                     │  api/NotifyTaskScheduler      边界接口 │
@@ -72,7 +72,7 @@
 ```text
 org.fjnu305.acm01.module.notify/
 │
-├── writeTask/                         # 块 A：写任务（订阅触发）
+├── writetask/                         # 块 A：写任务（订阅触发）
 │   ├── api/NotifyTaskScheduler.java
 │   ├── dto/NotifyScheduleCommand.java
 │   └── service/NotifyTaskScheduleService.java
@@ -103,7 +103,7 @@ org.fjnu305.acm01.module.notify/
 
 ---
 
-### 3.1 writeTask — 每个文件
+### 3.1 writetask — 每个文件
 
 | 文件 | 职责 | 输入 | 输出 / 副作用 |
 |------|------|------|----------------|
@@ -207,7 +207,7 @@ WHERE subscription_id=? AND status='PENDING'
 模块 3 SubscriptionService
     │ schedule(NotifyScheduleCommand)
     ▼
-writeTask/NotifyTaskScheduleService  →  notify_task 表
+writetask/NotifyTaskScheduleService  →  notify_task 表
 
 （时间流逝，scheduled_at 到期）
 
@@ -217,8 +217,8 @@ discovery/NotifyScanJob  →  publisher  →  delivery/NotifyDispatchService  �
 **硬性规则：** 模块 3 只能 import：
 
 ```java
-import org.fjnu305.acm01.module.notify.writeTask.api.NotifyTaskScheduler;
-import org.fjnu305.acm01.module.notify.writeTask.dto.NotifyScheduleCommand;
+import org.fjnu305.acm01.module.notify.writetask.api.NotifyTaskScheduler;
+import org.fjnu305.acm01.module.notify.writetask.dto.NotifyScheduleCommand;
 ```
 
 | 表 / 配置 | 归属 |
@@ -350,7 +350,7 @@ notify:
 
 | 现象 | 先查哪块 | 关键 SQL / 日志 |
 |------|----------|-----------------|
-| 订阅后无任务 | **writeTask** | `SELECT * FROM notify_task WHERE subscription_id=?` |
+| 订阅后无任务 | **writetask** | `SELECT * FROM notify_task WHERE subscription_id=?` |
 | 任务到期不发 | **discovery** | 日志 `Notify scan job dispatching` |
 | MQ 有消息不发信 | **delivery** consumer | RabbitMQ 队列；Consumer 异常日志 |
 | 邮件内容/SMTP 错 | **delivery** emailhandler | `notify_log.error_message` |
@@ -359,7 +359,7 @@ notify:
 
 ---
 
-### 8.2 writeTask 测试
+### 8.2 writetask 测试
 
 ```sql
 SELECT t.id, t.subscription_id, t.scheduled_at, t.status, t.idempotent_key,
@@ -455,8 +455,8 @@ PENDING ──发信成功──► SENT
 
 | 决策 | 说明 |
 |------|------|
-| 三分块 | writeTask / discovery / delivery 对应写、找、发 |
-| 模块 3 只碰 writeTask.api | 发现与执行对 subscription 不可见 |
+| 三分块 | writetask / discovery / delivery 对应写、找、发 |
+| 模块 3 只碰 writetask.api | 发现与执行对 subscription 不可见 |
 | 按 user 合并 | ScanJob 分组 + `sendMerged` 一封多段 |
 | MQ 默认开启 | 发现与执行解耦；可 `mq.enabled=false` 本地简化 |
 | 限流在 DispatchService | Redis `notify:rate:{userId}`，默认 60s |

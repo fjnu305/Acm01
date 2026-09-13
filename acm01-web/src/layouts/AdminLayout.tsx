@@ -1,6 +1,6 @@
 import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
-import UserAvatar from '../components/UserAvatar'
+import UserAvatar from '../shared/ui/UserAvatar'
 
 const NAV_ITEMS = [
   { to: '/admin', label: '控制台', icon: '◉', end: true },

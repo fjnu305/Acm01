@@ -413,7 +413,7 @@ Quartz NotifyScanJob 扫描到期任务 → 发邮件 → 写 notify_log
 
 > 脚本：`src/main/resources/db/init-subscription.sql`  
 > 实体：`org.fjnu305.acm01.module.notify.entity.NotifyTaskEntity`  
-> 生成：`org.fjnu305.acm01.module.notify.writeTask.service.NotifyTaskScheduleService.schedule`
+> 生成：`org.fjnu305.acm01.module.notify.writetask.service.NotifyTaskScheduleService.schedule`
 
 | 字段 | 类型 | 空 | 默认 | 说明 |
 |------|------|----|------|------|

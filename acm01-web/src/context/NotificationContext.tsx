@@ -9,8 +9,8 @@ import {
   type ReactNode,
 } from 'react'
 import { Client, type IMessage } from '@stomp/stompjs'
-import { getToken } from '../api/auth'
-import { INBOX_PUSH_EVENT, type InboxPushDetail } from '../api/inbox'
+import { getToken } from '../api/client'
+import { INBOX_PUSH_EVENT, type InboxPushDetail } from '../features/inbox/api'
 import { useAuth } from './AuthContext'
 import { useInboxUnread } from './InboxUnreadContext'
 

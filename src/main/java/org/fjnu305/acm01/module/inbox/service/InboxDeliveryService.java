@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.inbox.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.util.TextUtils;
+import org.fjnu305.acm01.common.util.TextUtils;
 import org.fjnu305.acm01.module.friend.service.OfficialUserService;
 import org.fjnu305.acm01.module.inbox.entity.InboxMessageEntity;
 import org.fjnu305.acm01.module.inbox.mapper.InboxMessageMapper;

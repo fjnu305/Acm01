@@ -1,0 +1,206 @@
+/* Community shell UI (from community-ui.css) */
+
+/* Community UI — Zhihu / modern feed style */
+
+.comm-page {
+  min-height: calc(100vh - 52px);
+  background: var(--bg-page);
+}
+
+.comm-body {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 20px 48px;
+}
+
+.comm-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+.comm-main {
+  min-width: 0;
+}
+
+.comm-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+/* hero / old subnav / search-bar removed (unused) */
+
+/* Empty / loading */
+
+/* ── Empty / loading ── */
+.comm-empty {
+  text-align: center;
+  padding: 60px 24px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px dashed var(--border);
+  margin-top: 0;
+}
+
+.comm-empty h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.comm-empty p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.comm-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 48px;
+  color: var(--text-muted);
+}
+
+.comm-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 16px;
+}
+
+.comm-pagination button {
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.comm-pagination button:hover:not(:disabled) {
+  border-color: #0066ff;
+  color: #0066ff;
+}
+
+.comm-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .comm-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .comm-sidebar {
+    order: -1;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- community polish (merged) ---- */
+
+/* Community section polish — per-board identity, no emoji icons */
+
+.comm-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.comm-section-head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.comm-section-head p {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.comm-board-social .feed-channel-bar {
+  border-radius: 12px 12px 0 0;
+  border-color: #bfdbfe;
+  background: linear-gradient(180deg, #eff6ff 0%, #fff 100%);
+}
+
+.comm-board-teams .comm-filter-row {
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px 12px 0 0;
+  border-bottom: none;
+  background: linear-gradient(180deg, #ecfdf5 0%, #fff 100%);
+  border-color: #a7f3d0;
+}
+
+.comm-board-teams .team-grid {
+  margin-top: 0;
+  padding: 4px 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+}
+
+.comm-board-teams .team-grid .team-card {
+  margin: 0 12px 12px;
+  width: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+.comm-tab[data-board='social'].active::after {
+  background: linear-gradient(90deg, var(--acm-red), var(--acm-blue));
+}
+
+.comm-tab[data-board='solutions'].active::after {
+  background: var(--acm-red);
+}
+
+.comm-tab[data-board='teams'].active::after {
+  background: #059669;
+}
+
+.side-widget h4 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.side-widget-social {
+  border-top-color: var(--acm-blue);
+}
+
+.side-widget-solutions {
+  border-top-color: var(--acm-red);
+}
+
+.side-widget-teams {
+  border-top-color: #059669;
+}

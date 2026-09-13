@@ -2,7 +2,7 @@ package org.fjnu305.acm01.module.inbox.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.inbox.dto.BroadcastMessageDTO;
 import org.fjnu305.acm01.module.inbox.service.InboxService;
 import org.springframework.security.access.prepost.PreAuthorize;

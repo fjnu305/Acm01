@@ -1,9 +1,9 @@
 package org.fjnu305.acm01.module.contest.query.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.fjnu305.acm01.module.contest.entity.ContestEntity;
 import org.fjnu305.acm01.module.contest.query.cache.ContestCacheService;
 import org.fjnu305.acm01.module.contest.query.mapper.ContestQueryMapper;

@@ -1,9 +1,9 @@
 package org.fjnu305.acm01.module.solution.access;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.access.ContentTypes;
-import org.fjnu305.acm01.Common.access.ContentVisibilitySnapshot;
-import org.fjnu305.acm01.Common.access.ContentVisibilitySource;
+import org.fjnu305.acm01.common.access.ContentTypes;
+import org.fjnu305.acm01.common.access.ContentVisibilitySnapshot;
+import org.fjnu305.acm01.common.access.ContentVisibilitySource;
 import org.fjnu305.acm01.module.solution.entity.SolutionEntity;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;
 import org.springframework.stereotype.Component;

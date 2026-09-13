@@ -2,7 +2,7 @@ package org.fjnu305.acm01.module.user.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.user.dto.AuthResponse;
 import org.fjnu305.acm01.module.user.dto.LoginRequest;
 import org.fjnu305.acm01.module.user.dto.RegisterRequest;

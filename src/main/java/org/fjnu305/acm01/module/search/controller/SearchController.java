@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.search.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.search.service.SearchQueryService;
 import org.fjnu305.acm01.module.search.vo.SearchResultVO;
 import org.springframework.web.bind.annotation.GetMapping;

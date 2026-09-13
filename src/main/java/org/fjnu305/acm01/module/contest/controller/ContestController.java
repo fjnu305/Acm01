@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.contest.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.result.PageResult;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.contest.vo.ContestVO;
 import org.fjnu305.acm01.module.contest.query.service.ContestQueryService;
 import org.springframework.web.bind.annotation.GetMapping;

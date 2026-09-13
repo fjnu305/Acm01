@@ -127,7 +127,7 @@
 |------|------|
 | 核心表 | `contest_subscription` |
 | 核心接口 | 订阅/取消/我的订阅；提醒档位 24h、1h |
-| 边界 | 通过 `notify.writeTask.api.NotifyTaskScheduler` 调用独立 notify 模块 |
+| 边界 | 通过 `notify.writetask.api.NotifyTaskScheduler` 调用独立 notify 模块 |
 | 依赖 | 模块 1、2 |
 | 预估周期 | 已完成 MVP |
 
@@ -140,10 +140,10 @@
 | 子项 | 内容 |
 |------|------|
 | 核心表 | `notify_task`、`notify_log` |
-| 内部分块 | **writeTask**（写任务）→ **discovery**（扫描分组）→ **delivery**（限流+发信） |
+| 内部分块 | **writetask**（写任务）→ **discovery**（扫描分组）→ **delivery**（限流+发信） |
 | 渠道 | 固定 **EMAIL**（SMTP + `notify_log` 审计） |
 | 技术点 | Quartz 扫描；RabbitMQ 异步（默认）；Redis 每用户限流；按 user 合并邮件 |
-| 流程 | 模块 3 → writeTask → notify_task → discovery → MQ/本地 → delivery → SENT |
+| 流程 | 模块 3 → writetask → notify_task → discovery → MQ/本地 → delivery → SENT |
 | 配置 | `notify.*` + Redis + RabbitMQ + `application-local.yml`（gitignore）+ Jasypt |
 | 依赖 | 模块 1、2、3（只读 `contest_subscription`） |
 | 状态 | **MVP 已完成**；站内消息为后续迭代 |

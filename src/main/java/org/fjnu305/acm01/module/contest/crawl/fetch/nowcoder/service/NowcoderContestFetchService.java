@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.crawl.fetch.nowcoder.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.crawl.fetch.PlatformContestFetchService;
 import org.fjnu305.acm01.module.contest.crawl.fetch.nowcoder.NowcoderCrawlProperties;
 import org.fjnu305.acm01.module.contest.crawl.fetch.nowcoder.NowcoderFetchCoordinator;

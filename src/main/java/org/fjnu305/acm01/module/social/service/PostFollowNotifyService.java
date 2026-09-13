@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.social.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.util.TextUtils;
+import org.fjnu305.acm01.common.util.TextUtils;
 import org.fjnu305.acm01.module.inbox.constant.InboxRefType;
 import org.fjnu305.acm01.module.inbox.service.InboxDeliveryService;
 import org.fjnu305.acm01.module.user.entity.UserEntity;

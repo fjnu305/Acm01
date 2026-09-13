@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.social.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.social.entity.PostEntity;
 import org.fjnu305.acm01.module.social.mapper.PostMapper;
 import org.springframework.stereotype.Service;

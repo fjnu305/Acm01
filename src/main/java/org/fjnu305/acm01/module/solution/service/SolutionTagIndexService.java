@@ -5,20 +5,17 @@ import lombok.extern.slf4j.Slf4j;
 import org.fjnu305.acm01.module.solution.entity.SolutionEntity;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;
 import org.fjnu305.acm01.module.solution.mapper.SolutionTagMapper;
-import org.springframework.boot.autoconfigure.condition.ConditionalOnBean;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import javax.sql.DataSource;
 import java.util.ArrayList;
 import java.util.List;
 
 @Slf4j
 @Service
 @RequiredArgsConstructor
-@ConditionalOnBean(DataSource.class)
 public class SolutionTagIndexService {
 
     private final SolutionTagMapper solutionTagMapper;

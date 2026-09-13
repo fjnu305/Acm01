@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.websocket;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Config.AcmWebProperties;
+import org.fjnu305.acm01.config.AcmWebProperties;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.messaging.simp.config.ChannelRegistration;

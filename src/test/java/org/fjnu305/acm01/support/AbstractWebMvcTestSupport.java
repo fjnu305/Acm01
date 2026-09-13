@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.support;
 
-import org.fjnu305.acm01.Security.JwtAccessDeniedHandler;
-import org.fjnu305.acm01.Security.JwtAuthenticationEntryPoint;
-import org.fjnu305.acm01.Security.JwtTokenProvider;
+import org.fjnu305.acm01.security.JwtAccessDeniedHandler;
+import org.fjnu305.acm01.security.JwtAuthenticationEntryPoint;
+import org.fjnu305.acm01.security.JwtTokenProvider;
 import org.fjnu305.acm01.module.user.mapper.RoleMapper;
 import org.fjnu305.acm01.module.user.mapper.UserMapper;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;

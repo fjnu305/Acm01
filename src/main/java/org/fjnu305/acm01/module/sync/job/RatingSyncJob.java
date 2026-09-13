@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.sync.job;
 
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.job.RedisJobLock;
+import org.fjnu305.acm01.common.job.RedisJobLock;
 import org.fjnu305.acm01.module.sync.config.SyncProperties;
 import org.fjnu305.acm01.module.sync.service.RatingSyncService;
 import org.quartz.DisallowConcurrentExecution;

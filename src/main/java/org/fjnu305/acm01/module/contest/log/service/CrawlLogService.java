@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.contest.log.service;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.enums.CrawlLogStatus;
-import org.fjnu305.acm01.Common.http.AppHttpProperties;
+import org.fjnu305.acm01.common.enums.CrawlLogStatus;
+import org.fjnu305.acm01.common.http.AppHttpProperties;
 import org.fjnu305.acm01.module.contest.crawl.mapper.ContestSourceMapper;
 import org.fjnu305.acm01.module.contest.log.dto.ContestPersistCountsDTO;
 import org.fjnu305.acm01.module.contest.log.dto.CrawlOutcome;

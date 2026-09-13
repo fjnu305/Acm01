@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.sync.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.sync.dto.BindCfHandleRequest;
 import org.fjnu305.acm01.module.sync.entity.CfRatingHistoryEntity;
 import org.fjnu305.acm01.module.sync.entity.OjAccountEntity;

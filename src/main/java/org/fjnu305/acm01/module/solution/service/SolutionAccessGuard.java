@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.solution.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.solution.entity.SolutionEntity;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;
 import org.springframework.stereotype.Service;

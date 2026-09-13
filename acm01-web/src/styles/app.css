@@ -1,0 +1,19 @@
+/**
+ * App stylesheet entry — import order matters.
+ * tokens → base shell → feature styles → wayfinding skin last.
+ */
+@import './tokens.css';
+@import '../index.css';
+@import './luogu-theme.css';
+@import './community-ui-overrides.css';
+@import '../shared/community/styles.css';
+@import '../features/contest/styles.css';
+@import '../features/solution/styles.css';
+@import '../features/solution/editor.css';
+@import '../features/team/styles.css';
+@import '../features/social/styles.css';
+@import '../features/inbox/styles.css';
+@import '../features/account/styles.css';
+@import '../features/admin/styles.css';
+@import '../features/wiki/styles.css';
+@import './terminal-wayfinding.css';

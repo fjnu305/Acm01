@@ -1,136 +1,7 @@
-/* ACM brand theme — red / white / blue balloons */
+/* Residual brand accents & widgets.
+ * Shell chrome (header/nav/auth) lives in terminal-wayfinding.css — do not redefine here. */
 
-:root {
-  --bg-page: #f5f6f8;
-  --bg-surface: #ffffff;
-  --bg-subtle: #f8fafc;
-  --bg-muted: #eef2f6;
-  --bg-input: #ffffff;
-
-  --text-primary: #1e293b;
-  --text-secondary: #475569;
-  --text-muted: #94a3b8;
-
-  --border: #e2e8f0;
-  --border-light: #f1f5f9;
-
-  --acm-red: #e63946;
-  --acm-blue: #1d4ed8;
-
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-light: #eff6ff;
-  --accent-text: #1d4ed8;
-  --accent-border: #bfdbfe;
-
-  --nc-teal: #0d9488;
-  --nc-blue: #1d4ed8;
-  --nc-orange: #e63946;
-
-  --purple-light: #eff6ff;
-  --purple-text: #1d4ed8;
-
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
-  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05);
-
-  --radius-sm: 6px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-}
-
-/* ── Header ── */
-.lg-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: #fff;
-  border-bottom: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
-}
-
-.lg-header-inner {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 20px;
-  height: 52px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.lg-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: var(--text-primary);
-  font-weight: 700;
-  font-size: 1.05rem;
-  margin-right: 12px;
-  flex-shrink: 0;
-}
-
-.lg-nav {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  flex: 1;
-  min-width: 0;
-}
-
-.lg-nav-link {
-  position: relative;
-  padding: 14px 14px;
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-size: 0.9rem;
-  transition: color 0.15s;
-  white-space: nowrap;
-}
-
-.lg-nav-link:hover {
-  color: var(--acm-blue);
-}
-
-.lg-header-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.lg-user-btn {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 10px 4px 4px;
-  border: 1px solid transparent;
-  border-radius: 20px;
-  background: transparent;
-  cursor: pointer;
-  transition: background 0.15s, border-color 0.15s;
-}
-
-.lg-user-btn:hover {
-  background: var(--bg-subtle);
-  border-color: var(--border);
-}
-
-.lg-user-name {
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  max-width: 100px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.lg-user-btn.open {
-  background: var(--bg-subtle);
-  border-color: var(--border);
-}
-
+/* ── User menu panel ── */
 .lg-user-menu {
   position: relative;
 }
@@ -144,7 +15,7 @@
   padding: 8px;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--bg-surface, #fff);
   box-shadow: var(--shadow-md);
 }
 
@@ -191,6 +62,7 @@
   background: var(--bg-subtle);
 }
 
+/* ── My teams list cards ── */
 .my-teams-list {
   display: flex;
   flex-direction: column;
@@ -202,7 +74,7 @@
   padding: 16px 18px;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--bg-surface, #fff);
   text-decoration: none;
   color: inherit;
   transition: border-color 0.15s, box-shadow 0.15s;
@@ -237,7 +109,7 @@
 }
 
 .my-team-status.status-1 {
-  background: #e6f4ff;
+  background: color-mix(in srgb, var(--acm-blue) 12%, white);
   color: var(--acm-blue);
 }
 
@@ -279,7 +151,7 @@
   padding: 6px 14px;
   border: 1px solid var(--border);
   border-radius: 6px;
-  background: #fff;
+  background: var(--bg-surface, #fff);
   cursor: pointer;
 }
 
@@ -288,47 +160,7 @@
   cursor: not-allowed;
 }
 
-.lg-logout-btn {
-  padding: 6px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: #fff;
-  color: var(--text-secondary);
-  font-size: 0.85rem;
-  cursor: pointer;
-  transition: border-color 0.15s, color 0.15s;
-}
-
-.lg-nav-link.active {
-  color: var(--acm-blue);
-  font-weight: 600;
-}
-
-.lg-nav-link.active::after {
-  content: '';
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--acm-red), var(--acm-blue));
-  border-radius: 1px;
-}
-
-.lg-logout-btn:hover {
-  border-color: var(--acm-blue);
-  color: var(--acm-blue);
-}
-
-/* ── Buttons ── */
-.btn-primary {
-  background: var(--acm-blue);
-}
-
-.btn-primary:hover:not(:disabled) {
-  background: var(--accent-hover);
-}
-
+/* ── Accent helpers (token-driven) ── */
 .btn-outline:hover {
   border-color: var(--accent-border);
   color: var(--accent-text);
@@ -340,7 +172,6 @@
   color: var(--acm-blue) !important;
 }
 
-/* ── Logo mark fallback */
 .logo-mark {
   background: var(--acm-blue) !important;
 }
@@ -349,34 +180,19 @@
   background: linear-gradient(135deg, var(--acm-blue), #3b82f6) !important;
 }
 
-/* ── Dashboard ── */
-.dash-stat-item strong {
-  color: var(--acm-blue);
-}
 
-.hero-card-primary {
-  border-color: var(--accent-border);
-  background: linear-gradient(160deg, var(--accent-light) 0%, #fff 72%);
-}
 
-.hero-card h2 {
-  margin: 0 0 8px;
-  font-size: 1.12rem;
-  letter-spacing: -0.01em;
-}
 
-.hero-cta {
-  color: var(--acm-blue);
-}
 
-.quick-card:hover,
-.hero-card:hover {
+
+
+
+.quick-card:hover {
   border-color: var(--accent-border);
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
 }
 
-/* ── Contest tabs ── */
 .source-tab.active,
 .status-tab.active {
   border-color: var(--acm-blue);
@@ -384,11 +200,10 @@
   color: var(--accent-text);
 }
 
-/* ── Forms ── */
 .form-item input:focus,
 .form-item textarea:focus {
   border-color: var(--acm-blue);
-  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.12);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--acm-blue) 18%, transparent);
 }
 
 .checkbox input {
@@ -400,109 +215,18 @@
   border-top-color: var(--acm-blue);
 }
 
-/* ── Auth ── */
-.auth-page {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 32px 16px;
-  background: linear-gradient(180deg, var(--accent-light) 0%, var(--bg-page) 50%);
-}
-
-.auth-card {
-  width: 100%;
-  max-width: 400px;
-  padding: 36px 32px 28px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-}
-
-.auth-brand {
-  text-align: center;
-  margin-bottom: 28px;
-}
-
-.auth-brand h1 {
-  margin: 0;
-  font-size: 1.35rem;
-}
-
-.auth-brand p {
-  margin: 6px 0 0;
-  font-size: 0.88rem;
-  color: var(--text-muted);
-}
-
-.auth-card h2 {
-  margin: 0;
-  font-size: 1.15rem;
-}
-
-.auth-subtitle {
-  margin: 6px 0 20px;
-  font-size: 0.88rem;
-  color: var(--text-muted);
-}
-
-/* ── Page layout ── */
+/* ── Page layout bits ── */
 .page-content {
   padding: 20px 24px 40px;
 }
 
-.page-header h1 {
-  font-size: 1.35rem;
-  font-weight: 600;
-}
 
-.page-header {
-  margin-bottom: 20px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--border);
-}
 
-.dash-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 20px 24px;
-  margin-bottom: 20px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
-}
 
-.dash-banner-left h2 {
-  margin: 0 0 4px;
-  font-size: 1.2rem;
-}
 
-.dash-banner-left p {
-  margin: 0;
-  font-size: 0.88rem;
-  color: var(--text-muted);
-}
 
-.dash-stats-inline {
-  display: flex;
-  gap: 24px;
-}
 
-.dash-stat-item {
-  text-align: center;
-}
-
-.dash-stat-item span {
-  display: block;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
-/* 覆盖 index.css 里 btn-primary 默认 width:100%，避免顶栏/筛选按钮撑满整行 */
+/* Avoid index.css full-width btn-primary in toolbars */
 .btn-primary {
   width: auto;
   margin-top: 0;
@@ -523,33 +247,20 @@
   padding: 10px 16px;
 }
 
-.user-topbar {
-  display: none;
-}
 
-.user-main,
+
 .lg-main {
   background: var(--bg-page) !important;
 }
 
 @media (max-width: 900px) {
-  .comm-subnav-hint {
-    display: none;
-  }
+  
 
   .lg-user-name {
     display: none;
   }
 
-  .dash-banner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 
-  .dash-stats-inline {
-    width: 100%;
-    justify-content: space-between;
-  }
 
   .comm-shell-toolbar {
     margin-left: 0;

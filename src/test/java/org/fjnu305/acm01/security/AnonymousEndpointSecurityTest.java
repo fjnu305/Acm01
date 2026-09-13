@@ -139,7 +139,7 @@ class AnonymousEndpointSecurityTest extends AbstractSecurityFilterTestSupport {
     @Test
     void listContests_anonymous_returnsOk() throws Exception {
         when(contestQueryService.listContests(any(), any(), anyInt(), anyInt()))
-                .thenReturn(org.fjnu305.acm01.Common.result.PageResult.of(List.of(), 0, 1, 20));
+                .thenReturn(org.fjnu305.acm01.common.result.PageResult.of(List.of(), 0, 1, 20));
 
         mockMvc.perform(get("/api/contests"))
                 .andExpect(status().isOk());
@@ -170,7 +170,7 @@ class AnonymousEndpointSecurityTest extends AbstractSecurityFilterTestSupport {
     @Test
     void listTeams_anonymous_returnsOk() throws Exception {
         when(teamService.list(any(), any(), anyInt(), anyInt()))
-                .thenReturn(org.fjnu305.acm01.Common.result.PageResult.of(List.of(), 0, 1, 20));
+                .thenReturn(org.fjnu305.acm01.common.result.PageResult.of(List.of(), 0, 1, 20));
 
         mockMvc.perform(get("/api/teams"))
                 .andExpect(status().isOk());

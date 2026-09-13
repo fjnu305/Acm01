@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.module.solution;
 
-import org.fjnu305.acm01.Common.access.ContentAccessPolicy;
+import org.fjnu305.acm01.common.access.ContentAccessPolicy;
 import org.fjnu305.acm01.module.solution.mapper.SolutionMapper;
 import org.fjnu305.acm01.module.solution.mapper.SolutionTagMapper;
 import org.fjnu305.acm01.module.solution.mapper.SolutionTemplateMapper;

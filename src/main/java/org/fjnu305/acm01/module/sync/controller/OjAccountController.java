@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.sync.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.result.Result;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.sync.dto.BindCfHandleRequest;
 import org.fjnu305.acm01.module.sync.service.OjAccountService;
 import org.fjnu305.acm01.module.sync.vo.OjAccountVO;

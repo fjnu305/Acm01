@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.crawl.fetch.codeforces;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.crawl.fetch.codeforces.client.CodeforcesApiClient;
 import org.fjnu305.acm01.module.contest.crawl.fetch.PlatformContestFetchService;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;

@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.notify.discovery.job;
 
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Common.job.RedisJobLock;
+import org.fjnu305.acm01.common.job.RedisJobLock;
 import org.fjnu305.acm01.module.notify.config.NotifyProperties;
 import org.fjnu305.acm01.module.notify.discovery.service.NotifyScanService;
 import org.quartz.DisallowConcurrentExecution;

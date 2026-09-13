@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.solution.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.fjnu305.acm01.module.solution.dto.SolutionCreateRequest;
 import org.fjnu305.acm01.module.solution.dto.SolutionUpdateRequest;
 import org.fjnu305.acm01.module.solution.vo.SolutionDetailVO;

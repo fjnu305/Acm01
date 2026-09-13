@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.user.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.result.Result;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.user.dto.PublicProfileVO;
 import org.fjnu305.acm01.module.user.dto.UserSearchVO;
 import org.fjnu305.acm01.module.user.service.UserProfileService;

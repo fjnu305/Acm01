@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.subscription.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.result.Result;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.subscription.dto.SubscribeRequest;
 import org.fjnu305.acm01.module.subscription.service.SubscriptionService;
 import org.fjnu305.acm01.module.subscription.vo.SubscriptionVO;

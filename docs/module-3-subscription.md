@@ -32,7 +32,7 @@
                             │ 仅依赖接口
                             ▼
 ┌─────────────────────────────────────────────────────────────┐
-│  module/notify/writeTask/      模块 4 的「写任务」子块         │
+│  module/notify/writetask/      模块 4 的「写任务」子块         │
 │  api/NotifyTaskScheduler             边界接口（模块 3 唯一触点）│
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -58,7 +58,7 @@
 ```text
 模块 3                              模块 4（notify）
 ────────                            ────────────────
-SubscriptionService                 writeTask/
+SubscriptionService                 writetask/
   │ subscribe()                       NotifyTaskScheduleService
   │   └─ NotifyTaskScheduler.schedule()   INSERT notify_task
   │ cancel()
@@ -68,8 +68,8 @@ SubscriptionService                 writeTask/
 **硬性规则：** `subscription` 包内 **禁止** import `notify.discovery.*` 或 `notify.delivery.*`，只能 import：
 
 ```java
-import org.fjnu305.acm01.module.notify.writeTask.api.NotifyTaskScheduler;
-import org.fjnu305.acm01.module.notify.writeTask.dto.NotifyScheduleCommand;
+import org.fjnu305.acm01.module.notify.writetask.api.NotifyTaskScheduler;
+import org.fjnu305.acm01.module.notify.writetask.dto.NotifyScheduleCommand;
 ```
 
 ---
@@ -223,7 +223,7 @@ FROM contest_subscription
 WHERE user_id = <你的user_id>
 ORDER BY id DESC;
 
--- ② 提醒任务（模块 4 writeTask 写入，此处用于联调确认）
+-- ② 提醒任务（模块 4 writetask 写入，此处用于联调确认）
 SELECT id, subscription_id, scheduled_at, status, idempotent_key
 FROM notify_task
 WHERE subscription_id IN (
@@ -299,7 +299,7 @@ mvn -q compile exec:java "-Dexec.mainClass=org.fjnu305.acm01.tools.JasyptEncrypt
 
 | 决策 | 说明 |
 |------|------|
-| 与模块 4 解耦 | 只依赖 `writeTask.api.NotifyTaskScheduler` 接口 |
+| 与模块 4 解耦 | 只依赖 `writetask.api.NotifyTaskScheduler` 接口 |
 | 渠道固定 EMAIL | 请求体不传 channel |
 | `notify_task` 不冗余 user_id | 发送时经 `subscription_id` JOIN |
 | 幂等键 | `userId:contestId:EMAIL:remindMinutes` |
@@ -310,7 +310,7 @@ mvn -q compile exec:java "-Dexec.mainClass=org.fjnu305.acm01.tools.JasyptEncrypt
 
 | 文档 | 内容 |
 |------|------|
-| [`module-4-notify.md`](module-4-notify.md) | writeTask / discovery / delivery 三分块 + 发信测试 |
+| [`module-4-notify.md`](module-4-notify.md) | writetask / discovery / delivery 三分块 + 发信测试 |
 | [`database-schema.md`](database-schema.md) §4 | 表结构 |
 | [`module-2-contest.md`](module-2-contest.md) | 赛事数据 |
 | [`architecture-modules.md`](architecture-modules.md) | 全站规划 |

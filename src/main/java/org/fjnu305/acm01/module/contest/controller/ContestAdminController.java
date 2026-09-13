@@ -1,10 +1,10 @@
 package org.fjnu305.acm01.module.contest.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.enums.ContestSource;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.enums.ContestSource;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.contest.crawl.service.ContestCrawlService;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.PathVariable;

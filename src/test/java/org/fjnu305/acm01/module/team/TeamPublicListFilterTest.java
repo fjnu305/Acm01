@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.team;
 
-import org.fjnu305.acm01.Common.access.Viewer;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.access.Viewer;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.team.service.TeamQueryService;
 import org.junit.jupiter.api.Test;
 

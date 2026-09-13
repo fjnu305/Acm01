@@ -13,7 +13,7 @@ import {
   getToken,
   isAdmin,
   type UserInfo,
-} from '../api/auth'
+} from '../features/account/auth'
 
 interface AuthContextValue {
   user: UserInfo | null

@@ -1,9 +1,9 @@
 package org.fjnu305.acm01.module.team.access;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.access.ContentTypes;
-import org.fjnu305.acm01.Common.access.ContentVisibilitySnapshot;
-import org.fjnu305.acm01.Common.access.ContentVisibilitySource;
+import org.fjnu305.acm01.common.access.ContentTypes;
+import org.fjnu305.acm01.common.access.ContentVisibilitySnapshot;
+import org.fjnu305.acm01.common.access.ContentVisibilitySource;
 import org.fjnu305.acm01.module.team.entity.TeamPostEntity;
 import org.fjnu305.acm01.module.team.mapper.TeamPostMapper;
 import org.springframework.stereotype.Component;

@@ -2,7 +2,7 @@ package org.fjnu305.acm01.module.websocket;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.fjnu305.acm01.Security.JwtTokenProvider;
+import org.fjnu305.acm01.security.JwtTokenProvider;
 import org.springframework.messaging.Message;
 import org.springframework.messaging.MessageChannel;
 import org.springframework.messaging.simp.stomp.StompCommand;

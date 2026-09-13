@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.contest.query.cache;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.fjnu305.acm01.module.contest.vo.ContestVO;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Service;

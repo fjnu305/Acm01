@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.contest.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.PageResult;
-import org.fjnu305.acm01.Common.result.Result;
+import org.fjnu305.acm01.common.result.PageResult;
+import org.fjnu305.acm01.common.result.Result;
 import org.fjnu305.acm01.module.contest.log.query.CrawlLogQueryService;
 import org.fjnu305.acm01.module.contest.log.vo.CrawlLogVO;
 import org.springframework.security.access.prepost.PreAuthorize;

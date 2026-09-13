@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.team;
 
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.team.domain.PendingKind;
 import org.fjnu305.acm01.module.team.entity.TeamMemberEntity;
 import org.fjnu305.acm01.module.team.entity.TeamPostEntity;

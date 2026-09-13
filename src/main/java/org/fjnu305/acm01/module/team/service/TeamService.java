@@ -6,7 +6,7 @@ import org.fjnu305.acm01.module.team.dto.TeamPublishRequest;
 import org.fjnu305.acm01.module.team.vo.TeamPostDetailVO;
 import org.fjnu305.acm01.module.team.vo.TeamPostVO;
 import org.fjnu305.acm01.module.team.vo.TeamRecommendVO;
-import org.fjnu305.acm01.Common.result.PageResult;
+import org.fjnu305.acm01.common.result.PageResult;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

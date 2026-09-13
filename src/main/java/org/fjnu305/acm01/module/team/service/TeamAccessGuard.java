@@ -1,8 +1,8 @@
 package org.fjnu305.acm01.module.team.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.team.domain.MemberStatus;
 import org.fjnu305.acm01.module.team.domain.PendingKind;
 import org.fjnu305.acm01.module.team.domain.TeamPostPolicy;

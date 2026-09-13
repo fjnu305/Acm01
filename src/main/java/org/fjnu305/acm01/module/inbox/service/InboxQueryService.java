@@ -1,10 +1,10 @@
 package org.fjnu305.acm01.module.inbox.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
-import org.fjnu305.acm01.Common.result.PageResult;
-import org.fjnu305.acm01.Common.util.PageParams;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
+import org.fjnu305.acm01.common.result.PageResult;
+import org.fjnu305.acm01.common.util.PageParams;
 import org.fjnu305.acm01.module.friend.service.FriendService;
 import org.fjnu305.acm01.module.friend.service.OfficialUserService;
 import org.fjnu305.acm01.module.inbox.constant.InboxCategory;

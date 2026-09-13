@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.support;
 
-import org.fjnu305.acm01.Security.JwtTokenProvider;
+import org.fjnu305.acm01.security.JwtTokenProvider;
 import org.fjnu305.acm01.module.user.entity.UserEntity;
 import org.fjnu305.acm01.module.user.mapper.RoleMapper;
 import org.fjnu305.acm01.module.user.mapper.UserMapper;

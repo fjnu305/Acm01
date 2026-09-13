@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.module.contest.crawl.fetch;
 
-import org.fjnu305.acm01.Common.enums.ContestSource;
+import org.fjnu305.acm01.common.enums.ContestSource;
 import org.fjnu305.acm01.module.contest.dto.ContestDTO;
 
 import java.util.List;

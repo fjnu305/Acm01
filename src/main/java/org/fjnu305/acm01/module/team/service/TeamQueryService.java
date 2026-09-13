@@ -1,12 +1,12 @@
 package org.fjnu305.acm01.module.team.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.access.ContentAccessPolicy;
-import org.fjnu305.acm01.Common.access.Viewer;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
-import org.fjnu305.acm01.Common.result.PageResult;
-import org.fjnu305.acm01.Common.util.PageParams;
+import org.fjnu305.acm01.common.access.ContentAccessPolicy;
+import org.fjnu305.acm01.common.access.Viewer;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
+import org.fjnu305.acm01.common.result.PageResult;
+import org.fjnu305.acm01.common.util.PageParams;
 import org.fjnu305.acm01.module.team.entity.TeamPostEntity;
 import org.fjnu305.acm01.module.team.mapper.TeamMemberMapper;
 import org.fjnu305.acm01.module.team.mapper.TeamPostMapper;

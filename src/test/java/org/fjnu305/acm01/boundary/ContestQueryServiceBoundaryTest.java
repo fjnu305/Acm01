@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.boundary;
 
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.contest.entity.ContestEntity;
 import org.fjnu305.acm01.module.contest.query.mapper.ContestQueryMapper;
 import org.fjnu305.acm01.module.contest.query.service.ContestQueryService;

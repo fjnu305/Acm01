@@ -2,8 +2,8 @@ package org.fjnu305.acm01.module.friend.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.result.Result;
-import org.fjnu305.acm01.Security.LoginUser;
+import org.fjnu305.acm01.common.result.Result;
+import org.fjnu305.acm01.security.LoginUser;
 import org.fjnu305.acm01.module.friend.dto.SendFriendRequestDTO;
 import org.fjnu305.acm01.module.friend.service.FriendService;
 import org.fjnu305.acm01.module.friend.vo.FriendRequestVO;

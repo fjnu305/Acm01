@@ -1,7 +1,7 @@
 package org.fjnu305.acm01.module.friend;
 
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
 import org.fjnu305.acm01.module.friend.dto.SendFriendRequestDTO;
 import org.fjnu305.acm01.module.friend.entity.FriendRequestEntity;
 import org.fjnu305.acm01.module.friend.mapper.FriendRequestMapper;

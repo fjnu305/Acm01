@@ -1,9 +1,9 @@
 package org.fjnu305.acm01.module.user.service;
 
 import lombok.RequiredArgsConstructor;
-import org.fjnu305.acm01.Common.exception.BusinessException;
-import org.fjnu305.acm01.Common.exception.ErrorCode;
-import org.fjnu305.acm01.Security.JwtTokenProvider;
+import org.fjnu305.acm01.common.exception.BusinessException;
+import org.fjnu305.acm01.common.exception.ErrorCode;
+import org.fjnu305.acm01.security.JwtTokenProvider;
 import org.fjnu305.acm01.module.friend.service.FriendshipBootstrapService;
 import org.fjnu305.acm01.module.user.dto.AuthResponse;
 import org.fjnu305.acm01.module.user.dto.LoginRequest;

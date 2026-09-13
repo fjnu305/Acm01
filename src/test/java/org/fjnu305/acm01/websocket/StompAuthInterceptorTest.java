@@ -1,6 +1,6 @@
 package org.fjnu305.acm01.websocket;
 
-import org.fjnu305.acm01.Security.JwtTokenProvider;
+import org.fjnu305.acm01.security.JwtTokenProvider;
 import org.fjnu305.acm01.module.websocket.StompAuthInterceptor;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
